@@ -1,0 +1,95 @@
+# =============================================
+# .gitignore for Java Dynamic Web Project
+# Spring Tool Suite (STS) / Eclipse
+# =============================================
+
+# ----- Eclipse / STS IDE -----
+.classpath
+.project
+.settings/
+.metadata/
+*.launch
+*.factorypath
+bin/
+tmp/
+
+# ----- Maven -----
+target/
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+release.properties
+dependency-reduced-pom.xml
+buildNumber.properties
+.mvn/timing.properties
+.mvn/wrapper/maven-wrapper.jar
+
+# ----- Gradle (if applicable) -----
+.gradle/
+build/
+!gradle/wrapper/gradle-wrapper.jar
+!**/src/main/**/build/
+!**/src/test/**/build/
+
+# ----- Spring Boot -----
+spring-shell.log
+*.log
+logs/
+
+# ----- Web / Dynamic Web Project -----
+WebContent/WEB-INF/lib/
+src/main/webapp/WEB-INF/lib/
+*.war
+*.ear
+*.jar
+!lib/*.jar
+
+# ----- Tomcat / Server -----
+.tomcat/
+wtpwebapps/
+.wtpmodules
+
+# ----- MySQL / Database -----
+*.sql.bak
+db-config.properties
+application-local.properties
+application-secret.properties
+
+# ----- Environment & Secrets -----
+*.env
+.env
+*.properties.local
+secrets.yml
+credentials.json
+
+# ----- OS Generated -----
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# ----- Java -----
+*.class
+*.jar
+*.war
+*.ear
+hs_err_pid*
+replay_pid*
+
+# ----- Node / Frontend (if mixed project) -----
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# ----- IntelliJ IDEA (if switching IDEs) -----
+.idea/
+*.iws
+*.iml
+*.ipr
+out/
